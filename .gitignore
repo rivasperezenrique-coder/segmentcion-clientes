@@ -1,17 +1,45 @@
-.venv/
+# Entornos virtuales
 venv/
+.venv/
+env/
+
+# Datos y resultados
 data/
+datos/
 output/
+resultados/
 graficas/
+reportes/
+
+# Archivos de datos
 *.csv
 *.xlsx
+*.xls
 *.pdf
 *.pkl
+*.pickle
+*.db
+
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporales
 .ipynb_checkpoints/
+
+# Sistema/IDE
 .DS_Store
 .vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# EXCEPCIONES (archivos que SÍ subir)
 !README.md
 !requirements.txt
 !setup.sh
-!notebooks/*.ipynb
+!*.py
+!*.ipynb
