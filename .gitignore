@@ -1,0 +1,50 @@
+
+cat > .gitignore << 'EOF'
+# ============ ENTORNOS VIRTUALES ============
+.venv/
+venv/
+env/
+.env/
+
+# ============ DATOS Y ARCHIVOS GRANDES ============
+data/           # ← ¡IMPORTANTE! Excluir carpeta data completa
+output/         # ← Excluir outputs generados
+graficas/       # ← Excluir gráficas generadas
+
+# ============ ARCHIVOS ESPECÍFICOS ============
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.pkl
+*.db
+*.sqlite3
+
+# ============ PYTHON ============
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# ============ NOTEBOOKS TEMPORALES ============
+.ipynb_checkpoints/
+*.ipynb_checkpoints/*
+
+# ============ SISTEMA/IDE ============
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============ LOGS ============
+*.log
+logs/
+
+# ============ EXCEPCIONES (archivos que SÍ subir) ============
+!README.md
+!requirements.txt
+!setup.sh
+!notebooks/*.ipynb   # Subir notebooks de análisis
+EOF
+
